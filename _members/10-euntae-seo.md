@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Euntae Seo
-degree: M.S. Student
+degree: Integrated M.S.–Ph.D. Student
 affiliation: Department of Artificial Intelligence Convergence, Graduate School, Pukyong National University
 email: syt06100@naver.com
 img: assets/img/members/euntae-seo.jpg

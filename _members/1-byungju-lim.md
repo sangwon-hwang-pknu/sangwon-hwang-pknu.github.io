@@ -2,7 +2,7 @@
 layout: page
 title: Byungju Lim
 degree: Ph.D. Electrical and Computing Engineering
-affiliation: Assistant Professor, Department of Electronic Engineering, Pukyong National University (PKNU)
+affiliation: Associate Professor, Department of Electronic Engineering, Pukyong National University (PKNU)
 email: limbj@pknu.ac.kr
 img: assets/img/members/byungju-lim.jpg
 importance: 1
